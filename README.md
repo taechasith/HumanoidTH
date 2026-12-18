@@ -359,5 +359,5 @@ The original Python/FastAPI MVP remains in the `src/` directory for historical r
 ---
 
 <p align="center">
-  Made with 💚, 💛 and 🤖 in Thailand
+  Made as a CHEAP Demo, For HRI HACKATHON THAILAND 2026
 </p>
